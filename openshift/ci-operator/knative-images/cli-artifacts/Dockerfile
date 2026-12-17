@@ -8,8 +8,8 @@ WORKDIR /workspace
 # Allow copying from higher directory when context is limited
 COPY . .
 ENV TAG="v1.17.0"
-ENV KN_PLUGIN_FUNC_UTIL_IMAGE=registry.redhat.io/openshift-serverless-1/kn-plugin-func-func-util-rhel9@sha256:76dbcac553b087a6e0065bf4dabe2a40cc316b7739a7be05f7202c10b111805d
-ENV KN_PLUGIN_EVENT_SENDER_IMAGE=registry.redhat.io/openshift-serverless-1/kn-plugin-event-sender-rhel9@sha256:108f49209674ae205466a893aba31f00c504e5eaef1d9c532d1cdf2c50392bf4
+ENV KN_PLUGIN_FUNC_UTIL_IMAGE=registry.redhat.io/openshift-serverless-1/kn-plugin-func-func-util-rhel9@sha256:88f93e91644157ebfbe6837182c7e64e4f156ff8ab534617d937b7e65d510a78
+ENV KN_PLUGIN_EVENT_SENDER_IMAGE=registry.redhat.io/openshift-serverless-1/kn-plugin-event-sender-rhel9@sha256:9cc0389f47ba46b87cb07df9206159b7220d14cca810f04dc8eafa167b7b14ff
 # Build binaries
 # RUN make build-cross-package
 RUN ./hack/build.sh -p linux amd64
